@@ -1,0 +1,25 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+body{ 
+  padding: 20px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+img{
+  height: 200px;
+}
+button{
+  background-color: cornsilk;
+   padding: 10px 20px; 
+  border-radius: 5px;
+  border: none;
+}
+button:active{
+  scale: 0.95;
+}
